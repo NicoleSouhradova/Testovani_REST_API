@@ -74,6 +74,7 @@ Projekt obsahuje manuální testování REST API pro správu studentů v testova
     - TC-19_POST_login_response.png
     - TC-20_POST_login_nespravne_heslo.png
     - TC-21_POST_login_chybejici_heslo.png
+- LICENSE
 - README.md
 - Testovani_REST_API.pdf
 
